@@ -1,0 +1,22 @@
+data segment 
+num1 dw 0064h
+num2 db 04h
+quo db ?
+rem db ?
+data ends
+
+code segment
+assume cs:code ,ds:data
+mov ax,data
+mov ds,ax
+mov ax.num1
+mov bl,num2
+dib bl
+mov quo,al
+mov rem,al
+int 03h
+code ends
+end
+
+
+ 

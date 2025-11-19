@@ -1,0 +1,19 @@
+data segment
+num1 dw 7432H
+num2 dw 5659H
+res dw ?
+data ends
+code segment
+assume cs:code,ds:data
+mov ax,data
+mov ds,ax
+mov ax,num1
+mov bx,num2
+add ax,bx
+mov res,ax
+int 03H
+code ends
+end
+
+
+
